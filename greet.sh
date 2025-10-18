@@ -2,7 +2,7 @@
 
 if [ $1 ]
 then
-	echo "Welcome to the LINUX Research Lab, $1!"
+	echo "Welcome to the LINUX Research Lab, $*!"
 
 else
 	echo -e "Please enter your name: \c"
