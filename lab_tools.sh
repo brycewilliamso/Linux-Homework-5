@@ -9,4 +9,9 @@ function show_user() {
 	echo "Hostname of current session is: $HOSTNAME"
 }
 
+function main() {
 show_date
+show_user
+}
+
+main
