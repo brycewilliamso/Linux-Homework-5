@@ -1,7 +1,7 @@
 #!/bin/bash
 
-until [ "$ANSWER" = "yes" ] || [ "$ANSWER" = "YES" ] || [ "$ANSWER" = "Yes" ]
+until [ "$ANSWER" = "YES" ] || [ "$ANSWER" = "Yes" ] || [ "$ANSWER" = "yes" ]
 do
-	echo "Please type 'yes' to continue."
+	echo "Please type 'YES' to continue."
 	read ANSWER
 done
