@@ -5,4 +5,11 @@ read N
 if [ ! -n "$N" ] || [ "$N" -eq 0 ]
 then
 	echo "Invalid number entered for N. Exiting program."
+
+else
+	while [ $N -ge 1 ]
+	do
+		echo "$N"
+		N=$(($N - 1))
+	done
 fi
