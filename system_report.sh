@@ -14,12 +14,21 @@ echo "3) Exit"
 echo -e "Please choose an option: \c"
 read CHOICE
 
+while [ "$CHOICE" -ne 3 ]
+do
 	case $CHOICE in
 		1) show_uptime
+			echo -e "Please choose another: \c"
+			read CHOICE
 			;;
 		2) show_disk
-			;;
-		3) echo "Exiting program now."
+			echo -e "Please choose another: \c"
+                        read CHOICE
 			;;
 		*) echo "Invalid choice entered."
+			echo -e "Please choose another: \c"
+                        read CHOICE
+			;;
 	esac
+done
+echo "System report closed."
